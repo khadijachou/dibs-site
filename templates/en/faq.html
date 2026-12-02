@@ -36,14 +36,14 @@
 <button aria-controls="lang-menu" aria-expanded="false" aria-label="Language: English" class="lang-btn" type="button"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg><span>EN</span></button>
 <ul class="lang-menu" hidden="" id="lang-menu"><li><a aria-current="true" href="faq.html" lang="en">English</a></li><li><a href="fr/faq.html" lang="fr">Français</a></li><li><a href="es/faq.html" lang="es">Español</a></li></ul>
 </div>
-<a class="btn btn-primary btn-sm top-cta" href="#open">Open in Nimiq Pay</a>
+<a class="btn btn-primary btn-sm top-cta" href="https://nimpay.app/miniapps/open/dibs-sepia.vercel.app" rel="noopener" target="_blank">Open in Nimiq Pay</a>
 <button aria-controls="menu" aria-expanded="false" aria-label="Menu" class="menu-btn" type="button"><i></i><i></i></button>
 </div>
 </header>
 </div>
 <div class="menu" hidden="" id="menu">
 <nav aria-label="Main, mobile"><a href="./">Home</a><a href="how.html">How it works</a><a href="catalog.html">Catalog</a><a href="safety.html">Safety</a><a href="updates.html">Updates</a><a href="litepaper.html">Litepaper</a><a href="about.html">About</a><a aria-current="page" href="faq.html">FAQ</a></nav>
-<a class="btn btn-primary" href="#open">Open in Nimiq Pay</a>
+<a class="btn btn-primary" href="https://nimpay.app/miniapps/open/dibs-sepia.vercel.app" rel="noopener" target="_blank">Open in Nimiq Pay</a>
 </div>
 <main id="main">
 <section class="wrap phead">
@@ -96,21 +96,17 @@
 <div class="open">
 <div class="open-text">
 <h2 id="open-h">Call dibs on something</h2>
-<p class="open-sub">Dibs runs inside Nimiq Pay. Three steps and you are in.</p>
-<ol>
-<li>Open Nimiq Pay on your phone.</li>
-<li>Go to Mini Apps &gt; Custom URL.</li>
-<li><span>Enter <span class="addr">dibs-sepia.vercel.app</span> or scan the code.</span></li>
-</ol>
+<p class="open-sub">Dibs runs inside Nimiq Pay. One tap and you are in.</p>
 <div class="open-actions">
-<button class="btn btn-ink" data-link="https://dibs-sepia.vercel.app" id="copy" type="button">Copy the app link</button>
-<a class="plain" href="https://dibs-sepia.vercel.app" rel="noopener" target="_blank">Try the demo in your browser</a>
+<a class="btn btn-ink" href="https://nimpay.app/miniapps/open/dibs-sepia.vercel.app" rel="noopener" target="_blank">Open Dibs in Nimiq Pay</a>
+<button class="btn btn-line" data-link="https://nimpay.app/miniapps/open/dibs-sepia.vercel.app" id="copy" type="button">Copy the link</button>
 </div>
+<p class="open-quiet">No Nimiq Pay yet? The link offers the App Store and Google Play.</p>
 <p aria-live="polite" class="copied" id="copied" role="status"></p>
 </div>
 <div class="qr">
-<img alt="QR code of the Dibs app address, dibs-sepia.vercel.app" height="196" src="assets/qr-app.svg" width="196"/>
-<span>Scan in Nimiq Pay</span>
+<img alt="QR code that opens Dibs in Nimiq Pay" height="196" src="assets/qr-open-nimiq-pay.svg" width="196"/>
+<span>Scan with your phone to open Dibs in Nimiq Pay.</span>
 </div>
 </div>
 </section>
@@ -131,7 +127,7 @@
 <div class="wrap f-bottom">
 <div aria-label="Language" class="f-lang"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"></path></svg><a aria-current="true" href="faq.html" lang="en">English</a><a href="fr/faq.html" lang="fr">Français</a><a href="es/faq.html" lang="es">Español</a></div>
 <p class="f-ind">Dibs is independent. It is not sponsored by, partnered with or endorsed by Bitrefill or any brand shown on this site. Brand names and logos belong to their owners.</p>
-<p class="f-copy">© 2026 Dibs. Built for the Nimiq Mini Apps Competition, Cycle III (Save). Open source under the MIT licence.</p>
+<p class="f-copy">© 2026 Dibs. Winner of the Save category, Nimiq Mini Apps Competition, Cycle III. Open source under the MIT licence.</p>
 </div>
 </footer>
 <script>
@@ -171,7 +167,7 @@
   var cb = document.getElementById('copy'), cs = document.getElementById('copied');
   if (cb) cb.addEventListener('click', function () {
     var l = cb.getAttribute('data-link');
-    var done = function () { cs.textContent = 'Link copied. Paste it in Nimiq Pay > Mini Apps > Custom URL.'; };
+    var done = function () { cs.textContent = 'Link copied.'; };
     if (navigator.clipboard) navigator.clipboard.writeText(l).then(done, function () { cs.textContent = l; }); else cs.textContent = l;
   });
   /* background zone: mint around [data-zone=mint] */
